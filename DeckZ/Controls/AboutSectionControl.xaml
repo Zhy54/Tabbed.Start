@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<UserControl
+    x:Class="DeckZ.Controls.AboutSectionControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="using:DeckZ.Controls"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid RowDefinitions="Auto,Auto,Auto">
+        <Grid x:Name="LogoContainer" HorizontalAlignment="Center" Margin="10" MinHeight="32"
+              ColumnDefinitions="Auto,*" ColumnSpacing="10">
+            <Image x:Name="image" Width="32" Height="32" VerticalAlignment="Center">
+                <Image.Source>
+                    <SvgImageSource UriSource="ms-appx:///Resources/icon.svg" />
+                </Image.Source>
+            </Image>
+            <TextBlock Grid.Column="1" Text="Tabbed Start" FontSize="28" FontWeight="Bold"
+                       VerticalAlignment="Center" TextWrapping="Wrap"/>
+        </Grid>
+        <TextBlock x:Name="SubtitleText" Grid.Row="1" Margin="10,5,10,10" HorizontalAlignment="Center"
+                   FontSize="13" FontStyle="Italic" Opacity="0.7" TextAlignment="Center" TextWrapping="Wrap"/>
+
+        <!-- Each label shares a row with its value, even when text wraps. -->
+        <Grid Grid.Row="2" Margin="0,10,0,0" ColumnSpacing="16" RowSpacing="5"
+              RowDefinitions="Auto,Auto,Auto,Auto,Auto">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" MaxWidth="148"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock x:Name="VersionLabel" Style="{ThemeResource CaptionTextBlockStyle}" FontWeight="Medium" TextWrapping="Wrap"/>
+            <TextBlock x:Name="VersionText" Grid.Column="1" Style="{ThemeResource CaptionTextBlockStyle}"
+                       Opacity="0.7" Loaded="VersionText_Loaded" TextWrapping="Wrap"/>
+
+            <TextBlock x:Name="ForkByLabel" Grid.Row="1" FontSize="13" FontWeight="Medium" TextWrapping="Wrap"/>
+            <TextBlock x:Name="MaintainerName" Grid.Row="1" Grid.Column="1" FontSize="13"
+                       Opacity="0.7" Text="Zhy54 © 2026" TextWrapping="Wrap"/>
+
+            <TextBlock x:Name="BasedOnLabel" Grid.Row="2" FontSize="13" FontWeight="Medium" TextWrapping="Wrap"/>
+            <TextBlock Grid.Row="2" Grid.Column="1" FontSize="13" Opacity="0.7"
+                       TextWrapping="Wrap" Text="SLauncher (SIRIZ) · LauncherX (Apollo199999999)"/>
+
+            <TextBlock x:Name="GitHubLabel" Grid.Row="3" FontSize="13" FontWeight="Medium" TextWrapping="Wrap"/>
+            <HyperlinkButton Grid.Row="3" Grid.Column="1" Padding="0" FontSize="13"
+                             NavigateUri="https://github.com/Zhy54/Tabbed.Start">
+                <TextBlock Text="github.com/Zhy54/Tabbed.Start" FontSize="13" TextWrapping="Wrap"/>
+            </HyperlinkButton>
+            <TextBlock x:Name="LicenseLabel" Grid.Row="4" FontSize="13" FontWeight="Medium" TextWrapping="Wrap"/>
+            <HyperlinkButton x:Name="LicenseLink" Grid.Row="4" Grid.Column="1" Padding="0" FontSize="13"
+                             NavigateUri="https://github.com/Zhy54/DeckZ/blob/v1.0.2.4/LICENSE">
+                <TextBlock x:Name="LicenseText" FontSize="13" TextWrapping="Wrap"/>
+            </HyperlinkButton>
+        </Grid>
+    </Grid>
+</UserControl>
+
+

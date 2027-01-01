@@ -1,0 +1,1430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+ <xsd:element name="metadata">
+ <xsd:complexType>
+    <xsd:sequence>
+       <xsd:element name="value" type="xsd:string" minOccurs="0" />
+         </xsd:sequence>
+        <xsd:attribute name="name" use="required" type="xsd:string" />
+            <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+  <xsd:attribute ref="xml:space" />
+   </xsd:complexType>
+   </xsd:element>
+          <xsd:element name="assembly">
+    <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+          <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+   <xsd:element name="data">
+        <xsd:complexType>
+            <xsd:sequence>
+      <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+     <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+       </xsd:sequence>
+        <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+  <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+ </xsd:complexType>
+          </xsd:element>
+   <xsd:element name="resheader">
+          <xsd:complexType>
+        <xsd:sequence>
+     <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+     </xsd:sequence>
+   <xsd:attribute name="name" type="xsd:string" use="required" />
+  </xsd:complexType>
+          </xsd:element>
+    </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <!-- Main Window -->
+  <data name="AppTitle" xml:space="preserve">
+    <value>Tabbed Start</value>
+  </data>
+  <data name="WindowTitleSuffix" xml:space="preserve">
+    <value>ウィンドウタイトルの補足</value>
+  </data>
+  <data name="WindowTitleSuffixPlaceholder" xml:space="preserve">
+    <value>空欄なら Tabbed Start のみ</value>
+  </data>
+  <data name="TrayMenuOpen" xml:space="preserve">
+    <value>Tabbed Startを開く</value>
+  </data>
+  <data name="TrayMenuExit" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>すべて検索</value>
+  </data>
+  <data name="AddFileButton" xml:space="preserve">
+    <value>ファイル追加</value>
+  </data>
+  <data name="AddFolderButton" xml:space="preserve">
+    <value>フォルダ追加</value>
+  </data>
+  <data name="AddWebsiteButton" xml:space="preserve">
+    <value>サイト追加</value>
+  </data>
+  <data name="EmptyNoticeTitle" xml:space="preserve">
+    <value>何もありません。</value>
+  </data>
+  <data name="EmptyNoticeMessage" xml:space="preserve">
+    <value>アイテムを追加するには、左下のボタンをクリックするか、&#10;このウィンドウにドラッグしてください。</value>
+  </data>
+  <data name="LoadingMessage" xml:space="preserve">
+    <value>アイテムを読み込んでいます。お待ちください...</value>
+  </data>
+  <data name="LoadingWarning" xml:space="preserve">
+    <value>Tabbed Startを閉じないでください。</value>
+  </data>
+  
+  <!-- Tab Context Menu -->
+  <data name="TabRename" xml:space="preserve">
+    <value>名前を変更</value>
+  </data>
+  <data name="TabChangeColor" xml:space="preserve">
+    <value>色を変更</value>
+  </data>
+  <data name="TabDelete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="TabRenameTitle" xml:space="preserve">
+    <value>タブ名を変更</value>
+  </data>
+  <data name="TabRenamePlaceholder" xml:space="preserve">
+ <value>タブ名を入力</value>
+  </data>
+  <data name="TabDeleteTitle" xml:space="preserve">
+    <value>タブの削除確認</value>
+  </data>
+  <data name="TabDeleteMessage" xml:space="preserve">
+    <value>このタブを削除しますか？</value>
+  </data>
+<data name="TabDeleteWithItemsMessage" xml:space="preserve">
+    <value>このタブには{0}個のアイテムがあります。&#10;タブを削除すると、すべてのアイテムも削除されます。&#10;&#10;本当に削除しますか？</value>
+  </data>
+  <data name="TabCannotDeleteTitle" xml:space="preserve">
+    <value>削除できません</value>
+  </data>
+  <data name="TabCannotDeleteMessage" xml:space="preserve">
+ <value>最後のタブは削除できません。</value>
+  </data>
+  <data name="DefaultTabName" xml:space="preserve">
+    <value>ホーム</value>
+  </data>
+  <data name="NewTabName" xml:space="preserve">
+    <value>新しいタブ {0}</value>
+  </data>
+  
+  <!-- Tab Colors -->
+  <data name="ColorDefault" xml:space="preserve">
+    <value>既定</value>
+  </data>
+  <data name="ColorRed" xml:space="preserve">
+    <value>赤</value>
+  </data>
+  <data name="ColorOrange" xml:space="preserve">
+    <value>オレンジ</value>
+  </data>
+  <data name="ColorYellow" xml:space="preserve">
+    <value>黄</value>
+  </data>
+  <data name="ColorGreen" xml:space="preserve">
+    <value>緑</value>
+  </data>
+  <data name="ColorBlue" xml:space="preserve">
+    <value>青</value>
+  </data>
+  <data name="ColorIndigo" xml:space="preserve">
+    <value>藍</value>
+  </data>
+  <data name="ColorPurple" xml:space="preserve">
+    <value>紫</value>
+  </data>
+  <data name="ColorPink" xml:space="preserve">
+    <value>ピンク</value>
+  </data>
+  <data name="ColorGray" xml:space="preserve">
+    <value>灰色</value>
+  </data>
+  
+  <!-- Common Buttons -->
+  <data name="ButtonOK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ButtonCancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="ButtonDelete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="ButtonClose" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  
+  <!-- Settings Window -->
+  <data name="SettingsTitle" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="SettingsSubtitle" xml:space="preserve">
+    <value>すべてのページの変更を適用します。</value>
+  </data>
+  
+  <!-- Settings - General -->
+  <data name="SettingsFullscreenHeader" xml:space="preserve">
+    <value>全画面表示を有効にする</value>
+  </data>
+  <data name="SettingsFullscreenDescription" xml:space="preserve">
+    <value>Tabbed Startを全画面モードで使用します。</value>
+  </data>
+  <data name="SettingsGridAlignmentHeader" xml:space="preserve">
+    <value>グリッド配置</value>
+  </data>
+  <data name="SettingsGridAlignmentDescription" xml:space="preserve">
+    <value>アイテムが表示されるグリッドの配置方法を選択します。</value>
+  </data>
+  <data name="SettingsKeepOpenOnLaunchHeader" xml:space="preserve">
+    <value>項目を開いた後もウィンドウを表示</value>
+  </data>
+  <data name="SettingsKeepOpenOnLaunchDescription" xml:space="preserve">
+    <value>アプリ、ファイル、フォルダー、Web サイトを開いた後も Tabbed Start ウィンドウを表示します。項目を中クリックすると、その時だけ設定が反転します。</value>
+  </data>
+  <data name="TooltipPinWindow" xml:space="preserve">
+    <value>ウィンドウを最前面に固定</value>
+  </data>
+  <data name="TooltipUnpinWindow" xml:space="preserve">
+    <value>最前面の固定を解除</value>
+  </data>
+  <data name="SettingsAlwaysOnTopHeader" xml:space="preserve">
+    <value>メインウィンドウを常に手前に表示</value>
+  </data>
+  <data name="SettingsAlwaysOnTopDescription" xml:space="preserve">
+    <value>複数の項目を続けて開けるように、Tabbed Start を他のウィンドウより手前に表示します。</value>
+  </data>
+  <data name="ContextMenu_OpenKeep" xml:space="preserve">
+    <value>開いて Tabbed Start を開いたままにする</value>
+  </data>
+  <data name="ContextMenu_OpenMinimize" xml:space="preserve">
+    <value>開いて Tabbed Start を最小化</value>
+  </data>
+  <data name="ContextMenu_OpenHide" xml:space="preserve">
+    <value>開いて Tabbed Start をトレイに格納</value>
+  </data>
+  <data name="SettingsKeepInTaskbarHeader" xml:space="preserve">
+    <value>タスクバーに常に表示</value>
+  </data>
+  <data name="SettingsKeepInTaskbarDescription" xml:space="preserve">
+    <value>ウィンドウを閉じるか非表示にすると、タスクバーに最小化します。終了するには通知領域のメニューから「終了」を選択してください。</value>
+  </data>
+  <data name="SettingsStartWithWindowsHeader" xml:space="preserve">
+    <value>Windowsと同時に起動</value>
+  </data>
+  <data name="SettingsStartWithWindowsDescription" xml:space="preserve">
+    <value>Windowsの起動時にTabbed Startを自動的に起動します。</value>
+  </data>
+  <data name="SettingsGlobalHotkeyHeader" xml:space="preserve">
+    <value>グローバルショートカット</value>
+  </data>
+  <data name="SettingsGlobalHotkeyDescription" xml:space="preserve">
+    <value>Tabbed Start の起動時に登録し、トレイに格納した後も使えます。終了時に解除します。</value>
+  </data>
+  <data name="SettingsLanguageHeader" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="HotkeyTooltip" xml:space="preserve">
+    <value>キーを管理</value>
+  </data>
+  
+  <!-- Settings - Backup & Restore -->
+  <data name="SettingsBackupRestoreTitle" xml:space="preserve">
+    <value>バックアップと復元</value>
+  </data>
+  <data name="SettingsBackupRestoreSubtitle" xml:space="preserve">
+    <value>設定はユーザーごとに保存され、実行ファイルと一緒には移動しません。他のPCに設定を持っていくにはエクスポートしてください。</value>
+  </data>
+  <data name="SettingsExportHeader" xml:space="preserve">
+    <value>設定のエクスポート</value>
+  </data>
+  <data name="SettingsExportDescription" xml:space="preserve"><value>保存した設定、項目、タブ、キー割り当て、テーマ、ローカルの Links 内で参照するショートカットをエクスポートします。</value></data>
+  <data name="SettingsExportButton" xml:space="preserve">
+    <value>エクスポート...</value>
+  </data>
+  <data name="SettingsImportHeader" xml:space="preserve">
+    <value>設定のインポート</value>
+  </data>
+  <data name="SettingsImportDescription" xml:space="preserve">
+    <value>エクスポートしたファイルから設定、アイテム、タブを復元します。復元後は再起動が必要です。</value>
+  </data>
+  <data name="SettingsImportButton" xml:space="preserve">
+    <value>インポート...</value>
+  </data>
+
+  <!-- Settings - Cache Management -->
+  <data name="SettingsCacheManagementTitle" xml:space="preserve">
+    <value>キャッシュ管理</value>
+  </data>
+  <data name="SettingsCacheManagementSubtitle" xml:space="preserve">
+    <value>ウェブサイトアイコンはこのPCにローカルにキャッシュされます。</value>
+  </data>
+  <data name="SettingsFaviconCacheHeader" xml:space="preserve">
+    <value>ファビコンキャッシュ</value>
+  </data>
+  <data name="SettingsFaviconCacheDescription" xml:space="preserve">
+    <value>現在のキャッシュのサイトアイコンのみを削除します。</value>
+  </data>
+  <data name="SettingsCacheSizeCalculating" xml:space="preserve">
+  <value>キャッシュサイズ: 計算中...</value>
+  </data>
+  <data name="SettingsCacheSizeFormat" xml:space="preserve">
+    <value>キャッシュサイズ: {0}</value>
+  </data>
+  <data name="CacheSizeEmpty" xml:space="preserve">
+    <value>空</value>
+  </data>
+  <data name="SettingsClearCacheButton" xml:space="preserve">
+    <value>キャッシュをクリア</value>
+  </data>
+  <data name="SettingsCacheLocationHeader" xml:space="preserve">
+    <value>キャッシュの場所</value>
+  </data>
+  <data name="SettingsCacheLocationDescription" xml:space="preserve">
+    <value>選択先の Tabbed.Start.FaviconCache にアイコンをコピーします。元のファイルは残ります。</value>
+  </data>
+  <data name="SettingsOpenFolderButton" xml:space="preserve">
+    <value>フォルダを開く</value>
+  </data>
+  
+  <!-- Dialog Messages -->
+  <data name="DialogClearCacheTitle" xml:space="preserve">
+    <value>キャッシュをクリア</value>
+  </data>
+  <data name="DialogClearCacheContent" xml:space="preserve">
+    <value>キャッシュされたすべてのウェブサイトアイコンを削除しますか？必要に応じて再ダウンロードされます。</value>
+  </data>
+  <data name="DialogClearCacheConfirm" xml:space="preserve">
+    <value>クリア</value>
+  </data>
+  <data name="DialogSuccessTitle" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="DialogCacheCleared" xml:space="preserve">
+    <value>キャッシュが正常にクリアされました！</value>
+  </data>
+  <data name="DialogExportSuccessContent" xml:space="preserve">
+    <value>設定をエクスポートしました。</value>
+  </data>
+  <data name="DialogExportErrorTitle" xml:space="preserve">
+    <value>エクスポートに失敗しました</value>
+  </data>
+  <data name="TransferKeys" xml:space="preserve"><value>ショートカットキーも復元し、該当する現在の割り当てを置き換える</value></data>
+  <data name="TransferDeck" xml:space="preserve"><value>元の DeckZ 設定フォルダーからリンクとテーマを追加する</value></data>
+  <data name="TransferLegacy" xml:space="preserve"><value>旧バックアップ単体で復元できるのは記録されたランチャーのキーだけです。元のフォルダーを選択してキーの復元を有効にすると、旧既定値を含む DeckZ の 3 項目を復元できます。先に DeckZ を終了してください。</value></data>
+  <data name="TransferFolder" xml:space="preserve"><value>UserCache がある DeckZ の設定フォルダーを選択</value></data>
+  <data name="DialogImportConfirmTitle" xml:space="preserve">
+    <value>設定をインポートしますか？</value>
+  </data>
+  <data name="DialogImportConfirmContent" xml:space="preserve"><value>現在の設定をバックアップしてから、設定、項目、タブを置き換えます。既存のテーマとリンクファイルは残ります。信頼できるバックアップのみを使用してください。</value></data>
+  <data name="ButtonImport" xml:space="preserve">
+    <value>インポート</value>
+  </data>
+  <data name="DialogImportSuccessTitle" xml:space="preserve">
+    <value>インポート完了</value>
+  </data>
+  <data name="DialogImportSuccessContent" xml:space="preserve"><value>トレイから Tabbed Start を終了して再起動し、設定でショートカットキーを確認してください。外部のリンク先も確認してください。</value></data>
+  <data name="DialogImportErrorTitle" xml:space="preserve">
+    <value>インポートに失敗しました</value>
+  </data>
+  <data name="DialogHotkeyTitle" xml:space="preserve">
+    <value>グローバルホットキーを変更</value>
+  </data>
+  <data name="DialogHotkeySave" xml:space="preserve">
+  <value>保存</value>
+  </data>
+  <data name="DialogRestartTitle" xml:space="preserve">
+    <value>再起動が必要</value>
+  </data>
+  <data name="DialogRestartContent" xml:space="preserve">
+    <value>ホットキーの変更を適用するにはTabbed Startを再起動してください。</value>
+  </data>
+  <data name="HotkeyModifierLabel" xml:space="preserve">
+    <value>修飾キー:</value>
+  </data>
+  <data name="HotkeyKeyLabel" xml:space="preserve">
+    <value>キー:</value>
+  </data>
+  
+  <!-- Settings - About -->
+  <data name="SettingsAboutTitle" xml:space="preserve">
+    <value>について</value>
+  </data>
+  <data name="SettingsAboutHeader" xml:space="preserve">
+    <value>Tabbed Startについて</value>
+  </data>
+  <data name="SettingsAboutDescription" xml:space="preserve">
+    <value>Tabbed Startに関する情報を表示します。</value>
+  </data>
+  <data name="AboutSubtitle" xml:space="preserve">
+    <value>タブとグリッドをカスタマイズできる Windows ランチャー</value>
+  </data>
+  <data name="AboutVersion" xml:space="preserve">
+    <value>バージョン:</value>
+  </data>
+  <data name="AboutForkBy" xml:space="preserve">
+    <value>メンテナー：</value>
+</data>
+  <data name="AboutBasedOn" xml:space="preserve">
+    <value>ベース:</value>
+  </data>
+  <data name="AboutGitHub" xml:space="preserve">
+    <value>GitHub:</value>
+  </data>
+<data name="AboutLicense" xml:space="preserve">
+  <value>ライセンス:</value>
+  </data>
+  <data name="AboutViewLicense" xml:space="preserve">
+  <value>MITライセンスを表示</value>
+  </data>
+  
+  <!-- Toggle Switch -->
+  <data name="ToggleSwitchOn" xml:space="preserve">
+    <value>はい</value>
+  </data>
+  <data name="ToggleSwitchOff" xml:space="preserve">
+    <value>いいえ</value>
+  </data>
+  
+  <!-- Grid Alignment Options -->
+  <data name="GridAlignmentLeft" xml:space="preserve">
+ <value>左</value>
+  </data>
+  <data name="GridAlignmentCenter" xml:space="preserve">
+    <value>中央</value>
+  </data>
+  <data name="GridAlignmentFixedColumns" xml:space="preserve">
+    <value>固定列（等余白）</value>
+  </data>
+  
+  <data name="SettingsLanguage" xml:space="preserve">
+    <value>言語</value>
+</data>
+  <data name="SettingsLanguageDescription" xml:space="preserve">
+  <value>適用後に表示言語が切り替わります。</value>
+  </data>
+  <data name="SettingsRestartRequired" xml:space="preserve">
+    <value>言語変更を適用するには再起動が必要です</value>
+  </data>
+  
+  <!-- Tooltips -->
+  <data name="TooltipSettings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="TooltipClose" xml:space="preserve">
+    <value>Tabbed Startを閉じる</value>
+  </data>
+  
+  <!-- Drag and Drop -->
+  <data name="DragDropMessage" xml:space="preserve">
+    <value>ここにアイテムをドラッグ</value>
+  </data>
+  
+  <!-- Loading Dialog -->
+  <data name="LoadingTitle" xml:space="preserve">
+    <value>アイテムを読み込んでいます...</value>
+  </data>
+  <data name="LoadingSubtitle" xml:space="preserve">
+    <value>Tabbed Startを閉じないでください。</value>
+  </data>
+
+  <data name="ContextMenu_OpenFile" xml:space="preserve">
+  <value>ファイルを開く</value>
+</data>
+<data name="ContextMenu_OpenFileLocation" xml:space="preserve">
+  <value>ファイルの場所を開く</value>
+</data>
+<data name="ContextMenu_RemoveFileFromGroup" xml:space="preserve">
+  <value>グループからファイルを削除</value>
+</data>
+<data name="ContextMenu_RemoveFileFromDeckZ" xml:space="preserve">
+  <value>Tabbed Startからファイルを削除</value>
+</data>
+
+<data name="ContextMenu_OpenFolder" xml:space="preserve">
+  <value>フォルダを開く</value>
+</data>
+<data name="ContextMenu_OpenFolderLocation" xml:space="preserve">
+  <value>フォルダの場所を開く</value>
+</data>
+<data name="ContextMenu_RemoveFolderFromGroup" xml:space="preserve">
+  <value>グループからフォルダを削除</value>
+</data>
+<data name="ContextMenu_RemoveFolderFromDeckZ" xml:space="preserve">
+  <value>Tabbed Startからフォルダを削除</value>
+</data>
+
+<data name="ContextMenu_OpenWebsite" xml:space="preserve">
+  <value>ウェブサイトを開く</value>
+</data>
+<data name="ContextMenu_RemoveWebsiteFromGroup" xml:space="preserve">
+  <value>グループからウェブサイトを削除</value>
+</data>
+<data name="ContextMenu_RemoveWebsiteFromDeckZ" xml:space="preserve">
+  <value>Tabbed Startからウェブサイトを削除</value>
+</data>
+
+<data name="ContextMenu_RunAsAdmin" xml:space="preserve">
+  <value>管理者として実行を試みる</value>
+</data>
+<data name="ContextMenu_EditItem" xml:space="preserve">
+  <value>アイテムを編集</value>
+</data>
+
+<data name="EditItem_WindowTitle" xml:space="preserve">
+  <value>アイテムを編集</value>
+</data>
+
+<data name="EditItem_EditIconButton" xml:space="preserve">
+  <value>アイコンを編集</value>
+</data>
+
+<data name="EditItem_ResetIconButton" xml:space="preserve">
+  <value>アイコンをリセット</value>
+</data>
+
+<data name="EditItem_DisplayText" xml:space="preserve">
+  <value>表示テキスト:</value>
+</data>
+<data name="EditItem_DisplayTextTooltip" xml:space="preserve">
+  <value>Tabbed Startで表示されるテキストです。クリック時に起動されるアイテムには影響しません。</value>
+</data>
+
+<data name="EditItem_Link" xml:space="preserve">
+  <value>リンク:</value>
+</data>
+<data name="EditItem_LinkTooltip" xml:space="preserve">
+  <value>実際に起動されるパスまたはURLです。通常は表示テキストと同じです。</value>
+</data>
+
+<data name="EditItem_LaunchArgs" xml:space="preserve">
+  <value>起動引数:</value>
+</data>
+
+<data name="EditItem_CloseButton" xml:space="preserve">
+  <value>閉じる</value>
+</data>
+
+<data name="EditItem_SaveButton" xml:space="preserve">
+  <value>保存して終了</value>
+</data>
+  <data name="EditItem_Description" xml:space="preserve">
+    <value>説明：</value>
+  </data>
+  <data name="EditItem_DescriptionHint" xml:space="preserve">
+    <value>マウスを重ねたときに表示します。空欄の場合はリンクを表示します。</value>
+  </data>
+  <data name="TileWidth" xml:space="preserve">
+    <value>タイル幅（1×）</value>
+  </data>
+  <data name="LabelFont" xml:space="preserve">
+    <value>項目名のフォント</value>
+  </data>
+  <data name="LabelSize" xml:space="preserve">
+    <value>項目名の文字サイズ</value>
+  </data>
+  <data name="DefaultLabelFont" xml:space="preserve">
+    <value>システム既定</value>
+  </data>
+  <data name="AddFileDialog_SelectLabel" xml:space="preserve">
+    <value>追加するファイルを選択：</value>
+  </data>
+  <data name="AddFileDialog_OpenButton" xml:space="preserve">
+    <value>ファイルを開く</value>
+  </data>
+  <data name="AddFileDialog_ListHelp" xml:space="preserve">
+    <value>選択したファイルが下の一覧に表示されます。追加後に並べ替えられます。</value>
+  </data>
+  <data name="AddFileDialog_EmptyList" xml:space="preserve">
+    <value>ファイルが選択されていません</value>
+  </data>
+  <data name="AddFolderDialog_SelectLabel" xml:space="preserve">
+    <value>追加するフォルダーを選択：</value>
+  </data>
+  <data name="AddFolderDialog_OpenButton" xml:space="preserve">
+    <value>フォルダーを開く</value>
+  </data>
+  <data name="AddFolderDialog_ListHelp" xml:space="preserve">
+    <value>選択したフォルダーが下の一覧に表示されます。追加後に並べ替えられます。</value>
+  </data>
+  <data name="AddFolderDialog_EmptyList" xml:space="preserve">
+    <value>フォルダーが選択されていません</value>
+  </data>
+  <data name="AddWebsiteDialog_UrlLabel" xml:space="preserve">
+    <value>ウェブサイトの URL を入力してください：</value>
+  </data>
+  <data name="AddItemsDialog_RemoveTooltip" xml:space="preserve">
+    <value>Tabbed Start から削除</value>
+  </data>
+  <data name="LaunchArgumentsOptionalPlaceholder" xml:space="preserve">
+    <value>起動引数（省略可）</value>
+  </data>
+  <data name="EditItem_PathOrUrlPlaceholder" xml:space="preserve">
+    <value>パスまたは URL</value>
+  </data>
+  <data name="Group_CreateIndicator" xml:space="preserve">
+    <value>新しいグループを作成</value>
+  </data>
+  <data name="Group_AddItemIndicator" xml:space="preserve">
+    <value>グループに項目を追加</value>
+  </data>
+  <data name="Group_NameLabel" xml:space="preserve">
+    <value>グループ名：</value>
+  </data>
+  <data name="Group_Dissolve" xml:space="preserve"><value>グループを解除</value></data>
+  <data name="Group_Delete" xml:space="preserve"><value>グループを削除</value></data>
+  <data name="Group_DeletePrompt" xml:space="preserve"><value>「{0}」とグループ内の {1} 件の項目を Tabbed Start から削除します。ディスク上のファイルやプログラムは残ります。</value></data>
+  <data name="LinkedFolder_UnlinkParent" xml:space="preserve">
+    <value>親フォルダーと Tabbed Start の連携を解除</value>
+  </data>
+  <data name="AddItemsError_Title" xml:space="preserve">
+    <value>項目の追加中にエラーが発生しました</value>
+  </data>
+  <data name="AddItemsError_Message" xml:space="preserve">
+    <value>次の項目を Tabbed Start に読み込めませんでした。ファイルまたはフォルダーが移動または削除された可能性があります。保存場所を確認してから、もう一度追加してください。</value>
+  </data>
+  <data name="DragDrop_AddToDeckZ" xml:space="preserve">
+    <value>Tabbed Start に追加</value>
+  </data>
+  <data name="Group_DefaultName" xml:space="preserve">
+    <value>新しいグループ</value>
+  </data>
+  <data name="IconScale_Tooltip" xml:space="preserve">
+    <value>アイコンの倍率</value>
+  </data>
+  <data name="IconScale_AdjustTooltip" xml:space="preserve">
+    <value>アイコンの倍率を調整</value>
+  </data>
+  <data name="IconScale_CurrentTooltip" xml:space="preserve">
+    <value>現在の倍率</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>エラー</value>
+  </data>
+  <data name="PathNotFound" xml:space="preserve">
+    <value>パスが見つかりません</value>
+  </data>
+  <data name="Search_OpenUrlError" xml:space="preserve">
+    <value>URL を開けませんでした：\n{query}\n\nエラー：{ex.Message}</value>
+  </data>
+  <data name="Search_OpenPathError" xml:space="preserve">
+    <value>開けませんでした：\n{query}\n\nエラー：{ex.Message}</value>
+  </data>
+  <data name="Search_PathNotFoundMessage" xml:space="preserve">
+    <value>指定されたパスが存在しません：\n{query}\n\nパスを確認してもう一度お試しください。</value>
+  </data>
+  <data name="Item_RunErrorTitle" xml:space="preserve">
+    <value>項目を実行できませんでした</value>
+  </data>
+  <data name="Item_RunErrorMessage" xml:space="preserve">
+    <value>管理者として実行する場合は、この項目が管理者権限での実行に対応しているか確認してください。また、ファイルやフォルダーが移動または削除されていないか確認してください。</value>
+  </data>
+  <data name="Item_OpenLocationErrorTitle" xml:space="preserve">
+    <value>保存場所を開けませんでした</value>
+  </data>
+  <data name="Item_OpenLocationErrorMessage" xml:space="preserve">
+    <value>ディスク上の保存場所を開けませんでした。ファイルやフォルダーが移動または削除されていないか確認するか、しばらくしてからもう一度お試しください。</value>
+  </data>
+  <data name="EditIcon_FileFilter" xml:space="preserve">
+    <value>画像ファイル|*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.bmp;*.ico</value>
+  </data>
+  <data name="Backup_ExportFileFilter" xml:space="preserve">
+    <value>Tabbed Start の設定 (*.slauncherbackup)|*.slauncherbackup</value>
+  </data>
+  <data name="Backup_ImportFileFilter" xml:space="preserve">
+    <value>Tabbed Start の設定 (*.slauncherbackup)|*.slauncherbackup|すべてのファイル (*.*)|*.*</value>
+  </data>
+  <data name="Backup_InvalidFileMessage" xml:space="preserve">
+    <value>このファイルは有効な Tabbed Start 設定ファイルではありません。</value>
+  </data>
+  <data name="LinkedFolder_MissingSuffix" xml:space="preserve">
+    <value>（連携フォルダー）</value>
+  </data>
+  <data name="Legacy_DefaultTabName" xml:space="preserve">
+    <value>新しいタブ</value>
+  </data>
+  <data name="Legacy_NullTabNameFallback" xml:space="preserve">
+    <value>タブ {tabIndex + 1}</value>
+  </data>
+  <data name="ConvertTitle" xml:space="preserve"><value>ショートカットを直接起動に変換</value></data>
+  <data name="ConvertScope" xml:space="preserve"><value>表示中 {0} 件、ショートカット {1} 件、選択中 {2} 件。変換後に保存してください。</value></data>
+  <data name="ConvertApply" xml:space="preserve"><value>下書きに変換</value></data>
+  <data name="ConvertNone" xml:space="preserve"><value>表示中の項目に .lnk がありません。</value></data>
+  <data name="ConvertSkipped" xml:space="preserve"><value>変更しなかった項目</value></data>
+  <data name="ConvertResult" xml:space="preserve"><value>変換 {0} 件、スキップ {1} 件。確認後に保存してください。</value></data>
+  <data name="ConvertLocked" xml:space="preserve"><value>タブがロックされているかシステムの既定項目です</value></data>
+  <data name="ConvertFolder" xml:space="preserve"><value>作業フォルダーが一致しません</value></data>
+  <data name="ConvertIcon" xml:space="preserve"><value>アイコンを保持できません</value></data>
+  <data name="LinkWorking" xml:space="preserve"><value>作業フォルダー</value></data>
+  <data name="LinkKeep" xml:space="preserve"><value>ショートカットとして追加（.lnk のコピーを保持）</value></data>
+  <data name="LinkDrag" xml:space="preserve"><value>Tabbed Start に追加。Shift キーでショートカットを保持</value></data>
+  <data name="LinkImportError" xml:space="preserve"><value>一部の項目を追加できませんでした</value></data>
+  <data name="LinkDropError" xml:space="preserve"><value>ドロップを読み取れません。ファイルの追加を使用してください。</value></data>
+  <data name="LinkInvalid" xml:space="preserve"><value>ショートカットがないか読み取れません</value></data>
+  <data name="LinkSpecial" xml:space="preserve"><value>特殊なリンク先、権限、起動方法のため変換できません</value></data>
+  <data name="LinkUnavailable" xml:space="preserve"><value>リンク先または作業フォルダーが使用できません</value></data>
+  <data name="LinkArgsConflict" xml:space="preserve"><value>ショートカットと項目の両方に引数があります</value></data>
+  <data name="AddFileDialog_Title" xml:space="preserve">
+    <value>ファイルを追加</value>
+  </data>
+  <data name="AddFolderDialog_Title" xml:space="preserve">
+    <value>フォルダーを追加</value>
+  </data>
+  <data name="AddWebsiteDialog_Confirm" xml:space="preserve">
+    <value>ウェブサイトを追加</value>
+  </data>
+  <data name="PresetSave" xml:space="preserve">
+    <value>現在のウィンドウサイズを保存</value>
+  </data>
+  <data name="PresetFull" xml:space="preserve">
+    <value>空きを作るにはサイズを削除してください</value>
+  </data>
+  <data name="PresetEmpty" xml:space="preserve">
+    <value>未登録</value>
+  </data>
+  <data name="PresetUse" xml:space="preserve">
+    <value>クリックで適用、長押しで移動、右クリックで管理</value>
+  </data>
+  <data name="PresetLocked" xml:space="preserve">
+    <value>ロック中。クリックで適用、右クリックで解除</value>
+  </data>
+  <data name="PresetLock" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="PresetUnlock" xml:space="preserve">
+    <value>ロック解除</value>
+  </data>
+  <data name="PresetDelete" xml:space="preserve">
+    <value>サイズを削除</value>
+  </data>
+  <data name="PresetWindowed" xml:space="preserve">
+    <value>通常のウィンドウに戻してください。</value>
+  </data>
+  <data name="PresetError" xml:space="preserve">
+    <value>ウィンドウサイズを読み書きできません。</value>
+  </data>
+  <data name="PresetLockWindow" xml:space="preserve">
+    <value>サイズ変更と最大化を禁止</value>
+  </data>
+  <data name="PresetUnlockWindow" xml:space="preserve">
+    <value>ウィンドウサイズのロック解除</value>
+  </data>
+  <data name="PresetLockSlot" xml:space="preserve">
+    <value>プリセットをロック</value>
+  </data>
+  <data name="PresetUnlockSlot" xml:space="preserve">
+    <value>プリセットのロック解除</value>
+  </data>
+  <data name="PresetUnlockFirst" xml:space="preserve">
+    <value>保存の横の鍵でサイズのロックを解除してください。</value>
+  </data>
+  <data name="DevOptions" xml:space="preserve">
+    <value>開発者向けオプション</value>
+  </data>
+  <data name="DevBounds" xml:space="preserve">
+    <value>タイルの当たり判定を表示</value>
+  </data>
+  <data name="DevLegend" xml:space="preserve">
+    <value>W はグリッド幅、列数 × 列間隔、L / R は左右の余白、tile はタイル幅です。</value>
+  </data>
+  <data name="DevHide" xml:space="preserve">
+    <value>開発者モードを終了</value>
+  </data>
+  <data name="CacheChoose" xml:space="preserve">
+    <value>フォルダーを変更</value>
+  </data>
+  <data name="CacheDefault" xml:space="preserve">
+    <value>既定の場所に戻す</value>
+  </data>
+  <data name="CachePicker" xml:space="preserve">
+    <value>キャッシュの親フォルダーを選択</value>
+  </data>
+  <data name="CacheError" xml:space="preserve">
+    <value>アクセス権と空き容量を確認するか、別の場所を選択してください。</value>
+  </data>
+  <data name="LocalError" xml:space="preserve">
+    <value>設定を保存できませんでした。</value>
+  </data>
+  <data name="Editor_WidthError" xml:space="preserve">
+    <value>変更した列幅を保存できませんでした。</value>
+  </data>
+  <data name="Editor_Ungrouped" xml:space="preserve">
+    <value>グループなし</value>
+  </data>
+  <data name="Editor_WidthTip" xml:space="preserve">
+    <value>ドラッグで幅を変更、ダブルクリックで自動調整、右クリックでリセット</value>
+  </data>
+  <data name="Editor_Search" xml:space="preserve">
+    <value>すべての項目を検索</value>
+  </data>
+  <data name="Editor_DirtyOnly" xml:space="preserve">
+    <value>未保存のみ</value>
+  </data>
+  <data name="Editor_Recent" xml:space="preserve">
+    <value>直近の追加分</value>
+  </data>
+  <data name="Editor_Icons" xml:space="preserve">
+    <value>全アイコン</value>
+  </data>
+  <data name="Editor_DefaultIcon" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="Editor_CustomIcon" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="Editor_Group" xml:space="preserve">
+    <value>グループ</value>
+  </data>
+  <data name="Editor_Batch" xml:space="preserve">
+    <value>一括編集</value>
+  </data>
+  <data name="Editor_Clear" xml:space="preserve">
+    <value>絞り込みを解除</value>
+  </data>
+  <data name="Editor_Widths" xml:space="preserve">
+    <value>全列幅を戻す</value>
+  </data>
+  <data name="Editor_Undo" xml:space="preserve">
+    <value>元に戻す</value>
+  </data>
+  <data name="Editor_Redo" xml:space="preserve">
+    <value>やり直す</value>
+  </data>
+  <data name="Editor_Paste" xml:space="preserve">
+    <value>複数行貼付</value>
+  </data>
+  <data name="Editor_Page" xml:space="preserve">
+    <value>タブ</value>
+  </data>
+  <data name="Editor_GroupName" xml:space="preserve">
+    <value>グループ</value>
+  </data>
+  <data name="Editor_Name" xml:space="preserve">
+    <value>表示名</value>
+  </data>
+  <data name="Editor_Link" xml:space="preserve">
+    <value>リンク / パス</value>
+  </data>
+  <data name="Editor_Args" xml:space="preserve">
+    <value>起動引数</value>
+  </data>
+  <data name="Editor_Note" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="Editor_Filter" xml:space="preserve">
+    <value>絞り込み…</value>
+  </data>
+  <data name="Editor_Preview" xml:space="preserve">
+    <value>アイコンのプレビュー</value>
+  </data>
+  <data name="Editor_Down" xml:space="preserve">
+    <value>次の行</value>
+  </data>
+  <data name="Editor_Up" xml:space="preserve">
+    <value>前の行</value>
+  </data>
+  <data name="Editor_Next" xml:space="preserve">
+    <value>次の列</value>
+  </data>
+  <data name="Editor_SaveAll" xml:space="preserve">
+    <value>すべて保存</value>
+  </data>
+  <data name="Editor_Save" xml:space="preserve">
+    <value>行を保存</value>
+  </data>
+  <data name="Editor_Hide" xml:space="preserve">
+    <value>プレビューを隠す</value>
+  </data>
+  <data name="Editor_Show" xml:space="preserve">
+    <value>プレビューを表示</value>
+  </data>
+  <data name="Editor_Revert" xml:space="preserve">
+    <value>行を元に戻す</value>
+  </data>
+  <data name="Editor_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Editor_Pick" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="Editor_Reset" xml:space="preserve">
+    <value>戻す</value>
+  </data>
+  <data name="Editor_Select" xml:space="preserve">
+    <value>行を選択</value>
+  </data>
+  <data name="Editor_Status" xml:space="preserve">
+    <value>{0} / {1} 件表示 · 未保存 {2} 件</value>
+  </data>
+  <data name="Editor_AllTabs" xml:space="preserve">
+    <value>すべてのタブ ▾</value>
+  </data>
+  <data name="Editor_TabCount" xml:space="preserve">
+    <value>タブ {0} / {1} ▾</value>
+  </data>
+  <data name="Editor_Empty" xml:space="preserve">
+    <value>エディターを閉じ、ランチャーでファイル、フォルダー、サイトを追加してください。</value>
+  </data>
+  <data name="Editor_SearchTabs" xml:space="preserve">
+    <value>タブを検索</value>
+  </data>
+  <data name="Editor_All" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="Editor_Invert" xml:space="preserve">
+    <value>反転</value>
+  </data>
+  <data name="Editor_ApplyFilter" xml:space="preserve">
+    <value>適用</value>
+  </data>
+  <data name="Editor_PasteError" xml:space="preserve">
+    <value>1 列だけコピーし、表示中の編集可能な行数を確認してください。</value>
+  </data>
+  <data name="Editor_Pasted" xml:space="preserve">
+    <value>{0} 行を貼り付けました。一括で元に戻せます。</value>
+  </data>
+  <data name="Editor_Images" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="Editor_Saved" xml:space="preserve">
+    <value>{0} 件を保存しました</value>
+  </data>
+  <data name="Editor_SaveError" xml:space="preserve">
+    <value>保存に失敗しました。下書きは保持されます。</value>
+  </data>
+  <data name="Editor_Unsaved" xml:space="preserve">
+    <value>未保存の項目 {0} 件</value>
+  </data>
+  <data name="Editor_Summary" xml:space="preserve">
+    <value>変更したフィールドは {0} 件、絞り込みで非表示の未保存項目は {1} 件です。</value>
+  </data>
+  <data name="Editor_SaveExit" xml:space="preserve">
+    <value>すべて保存して終了</value>
+  </data>
+  <data name="Editor_Discard" xml:space="preserve">
+    <value>破棄して終了</value>
+  </data>
+  <data name="Editor_Return" xml:space="preserve">
+    <value>編集に戻る</value>
+  </data>
+  <data name="Editor_Mode" xml:space="preserve">
+    <value>編集モード</value>
+  </data>
+  <data name="Editor_UndoMove" xml:space="preserve">
+    <value>タブ間移動を取り消す</value>
+  </data>
+  <data name="Editor_Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Editor_BackupError" xml:space="preserve">
+    <value>自動バックアップ失敗</value>
+  </data>
+  <data name="Editor_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Editor_Restart" xml:space="preserve">
+    <value>再起動が必要です</value>
+  </data>
+  <data name="Editor_Restored" xml:space="preserve">
+    <value>設定を復元しました。トレイから Tabbed Start を終了し、再度開いてください。</value>
+  </data>
+  <data name="Editor_Wait" xml:space="preserve">
+    <value>終了できません</value>
+  </data>
+  <data name="Editor_Loading" xml:space="preserve">
+    <value>項目の読み込み後にもう一度お試しください。</value>
+  </data>
+  <data name="Editor_QuitError" xml:space="preserve">
+    <value>設定を保存できないため終了を中止しました</value>
+  </data>
+  <data name="Editor_Busy" xml:space="preserve">
+    <value>編集画面を閉じるか、再起動を完了してください。</value>
+  </data>
+  <data name="Editor_None" xml:space="preserve">
+    <value>色なし</value>
+  </data>
+  <data name="Editor_Custom" xml:space="preserve">
+    <value>色を指定…</value>
+  </data>
+  <data name="Editor_Color" xml:space="preserve">
+    <value>タブの色</value>
+  </data>
+  <data name="Editor_Apply" xml:space="preserve">
+    <value>適用</value>
+  </data>
+  <data name="Editor_Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Editor_Move" xml:space="preserve">
+    <value>{0} に移動</value>
+  </data>
+  <data name="Editor_Bay" xml:space="preserve">
+    <value>入り江</value>
+  </data>
+  <data name="Editor_Hex" xml:space="preserve">
+    <value>6 桁の 16 進カラーコードを入力してください。</value>
+  </data>
+  <data name="Editor_Large" xml:space="preserve">
+    <value>テーマファイルが大きすぎます</value>
+  </data>
+  <data name="Editor_Invalid" xml:space="preserve">
+    <value>テーマの形式が無効です</value>
+  </data>
+  <data name="Editor_Hint" xml:space="preserve">
+    <value>ランチャーでプレビューします。色は 16 進数 6 桁で入力してください。</value>
+  </data>
+  <data name="Editor_ThemeName" xml:space="preserve">
+    <value>テーマ名</value>
+  </data>
+  <data name="Editor_System" xml:space="preserve">
+    <value>システム</value>
+  </data>
+  <data name="Editor_Light" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="Editor_Dark" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="Editor_EditLight" xml:space="preserve">
+    <value>ライトを編集</value>
+  </data>
+  <data name="Editor_EditDark" xml:space="preserve">
+    <value>ダークを編集</value>
+  </data>
+  <data name="Editor_Accent" xml:space="preserve">
+    <value>インジケーターにタブの色を使う</value>
+  </data>
+  <data name="Editor_Frame" xml:space="preserve">
+    <value>ウィンドウ</value>
+  </data>
+  <data name="Editor_Edge" xml:space="preserve">
+    <value>枠線</value>
+  </data>
+  <data name="Editor_Home" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Editor_Labels" xml:space="preserve">
+    <value>項目名</value>
+  </data>
+  <data name="Editor_Strip" xml:space="preserve">
+    <value>タブバー</value>
+  </data>
+  <data name="Editor_Text" xml:space="preserve">
+    <value>タブ文字</value>
+  </data>
+  <data name="Editor_Active" xml:space="preserve">
+    <value>選択タブ背景</value>
+  </data>
+  <data name="Editor_ActiveText" xml:space="preserve">
+    <value>選択タブ文字</value>
+  </data>
+  <data name="Editor_Line" xml:space="preserve">
+    <value>選択の目印</value>
+  </data>
+  <data name="Editor_Live" xml:space="preserve">
+    <value>プレビュー中です。キャンセルで元の色に戻ります。</value>
+  </data>
+  <data name="Editor_RevertColor" xml:space="preserve">
+    <value>戻す</value>
+  </data>
+  <data name="Editor_Default" xml:space="preserve">
+    <value>既定</value>
+  </data>
+  <data name="Editor_Import" xml:space="preserve">
+    <value>読込</value>
+  </data>
+  <data name="Editor_Theme" xml:space="preserve">
+    <value>Tabbed Start テーマ</value>
+  </data>
+  <data name="Editor_Export" xml:space="preserve">
+    <value>書出</value>
+  </data>
+  <data name="Editor_Folder" xml:space="preserve">
+    <value>テーマ一覧</value>
+  </data>
+  <data name="Editor_Appearance" xml:space="preserve">
+    <value>外観とテーマ</value>
+  </data>
+  <data name="Editor_Set" xml:space="preserve">
+    <value>保存して適用</value>
+  </data>
+  <data name="Editor_Check" xml:space="preserve">
+    <value>テーマ名、色、再起動の必要性を確認してください。</value>
+  </data>
+  <data name="Editor_Auto" xml:space="preserve">
+    <value>自動保存</value>
+  </data>
+  <data name="Editor_Daily" xml:space="preserve">
+    <value>毎日</value>
+  </data>
+  <data name="Editor_Weekly" xml:space="preserve">
+    <value>毎週</value>
+  </data>
+  <data name="Editor_Fortnight" xml:space="preserve">
+    <value>隔週</value>
+  </data>
+  <data name="Editor_Monthly" xml:space="preserve">
+    <value>30 日ごと</value>
+  </data>
+  <data name="Editor_Keep" xml:space="preserve">
+    <value>{0} 件を保持</value>
+  </data>
+  <data name="Editor_Policy" xml:space="preserve">
+    <value>種類ごとに保存します。ロック済みは上限に含めません。手動バックアップは最初からロックされます。</value>
+  </data>
+  <data name="Editor_Now" xml:space="preserve">
+    <value>今すぐ保存</value>
+  </data>
+  <data name="Editor_Manual" xml:space="preserve">
+    <value>手動</value>
+  </data>
+  <data name="Editor_Copied" xml:space="preserve">
+    <value>保存済みの設定をバックアップしました。</value>
+  </data>
+  <data name="Editor_Lock" xml:space="preserve">
+    <value>ロック切替</value>
+  </data>
+  <data name="Editor_Choose" xml:space="preserve">
+    <value>バックアップを選択してください。</value>
+  </data>
+  <data name="Editor_Directory" xml:space="preserve">
+    <value>保存先</value>
+  </data>
+  <data name="Editor_Confirm" xml:space="preserve">
+    <value>現在の設定をバックアップしてから選択した版を復元</value>
+  </data>
+  <data name="Editor_History" xml:space="preserve">
+    <value>バックアップ</value>
+  </data>
+  <data name="Editor_Restore" xml:space="preserve">
+    <value>選択した版を復元</value>
+  </data>
+  <data name="Editor_ConfirmError" xml:space="preserve">
+    <value>バックアップを選択して確認欄にチェックしてください。</value>
+  </data>
+  <data name="Editor_IconFile" xml:space="preserve">
+    <value>アイコンまたは画像を選択してください。</value>
+  </data>
+  <data name="Editor_InvalidBackup" xml:space="preserve">
+    <value>設定またはタブがありません。</value>
+  </data>
+  <data name="Editor_Scheduled" xml:space="preserve">
+    <value>定期</value>
+  </data>
+  <data name="Editor_BeforeEdit" xml:space="preserve">
+    <value>編集前</value>
+  </data>
+  <data name="Editor_BeforeRestore" xml:space="preserve">
+    <value>復元前</value>
+  </data>
+  <data name="Editor_ReadIcon" xml:space="preserve">
+    <value>アイコン読込失敗</value>
+  </data>
+  <data name="Editor_BatchDefault" xml:space="preserve">
+    <value>既定で一括編集を使用</value>
+  </data>
+  <data name="TabLayout" xml:space="preserve">
+    <value>タブの表示</value>
+  </data>
+  <data name="TabRows" xml:space="preserve">
+    <value>複数行に折り返す</value>
+  </data>
+  <data name="TabSingle" xml:space="preserve">
+    <value>1 行でスクロール</value>
+  </data>
+  <data name="TabPlus" xml:space="preserve">
+    <value>新しいタブ</value>
+  </data>
+  <data name="TabLock" xml:space="preserve"><value>タブをロック</value></data>
+  <data name="TabUnlock" xml:space="preserve"><value>タブのロックを解除</value></data>
+  <data name="SectionGeneral" xml:space="preserve"><value>一般</value></data>
+  <data name="SectionLayout" xml:space="preserve"><value>レイアウト</value></data>
+  <data name="SectionEditing" xml:space="preserve"><value>編集</value></data>
+  <data name="SectionBackup" xml:space="preserve"><value>バックアップ</value></data>
+  <data name="SectionCache" xml:space="preserve"><value>アイコンキャッシュ</value></data>
+  <data name="SectionAbout" xml:space="preserve"><value>情報</value></data>
+  <data name="SectionSnap" xml:space="preserve"><value>グリッドに合わせる</value></data>
+  <data name="SectionSnapHint" xml:space="preserve"><value>サイズ変更時に行と列の境界に合わせます。吸着すると端が光ります。</value></data>
+  <data name="SnapWidth" xml:space="preserve"><value>幅を固定</value></data>
+  <data name="SnapHeight" xml:space="preserve"><value>高さを固定</value></data>
+  <data name="SnapBoth" xml:space="preserve"><value>幅と高さを固定</value></data>
+  <data name="SectionTheme" xml:space="preserve"><value>テーマ編集</value></data>
+  <data name="SectionOpen" xml:space="preserve"><value>開く</value></data>
+  <data name="SectionGrid" xml:space="preserve"><value>{0} 列 × {1} 行</value></data>
+  <data name="SectionSchedule" xml:space="preserve"><value>自動バックアップと履歴</value></data>
+  <data name="SectionAdvanced" xml:space="preserve"><value>詳細設定</value></data>
+  <data name="SectionAdvancedHint" xml:space="preserve"><value>吸着距離、タイル幅、フォントとサイズ、アイコンキャッシュ</value></data>
+  <data name="SectionCapture" xml:space="preserve"><value>吸着距離（%）</value></data>
+  <data name="SectionRelease" xml:space="preserve"><value>解除距離（%）</value></data>
+  <data name="SectionCaptureHint" xml:space="preserve"><value>セルの大きさに対する割合です。</value></data>
+  <data name="SectionReleaseHint" xml:space="preserve"><value>吸着距離より 5 ポイント以上大きく設定します。</value></data>
+  <data name="SectionResetSnap" xml:space="preserve"><value>既定値に戻す（15% / 30%）</value></data>
+  <data name="SectionEmptyHistory" xml:space="preserve"><value>バックアップはありません。今すぐ作成して設定を保存できます。</value></data>
+  <data name="SectionWinX" xml:space="preserve"><value>Win+X</value></data>
+  <data name="WinXShow" xml:space="preserve"><value>Win+X タブを表示</value></data>
+  <data name="WinXHide" xml:space="preserve"><value>非表示</value></data>
+  <data name="WinXRestore" xml:space="preserve"><value>復元</value></data>
+  <data name="WinXRemoved" xml:space="preserve"><value>削除した項目</value></data>
+  <data name="WinXReset" xml:space="preserve"><value>項目と順序を既定に戻す</value></data>
+  <data name="WinXHotkeyFailed" xml:space="preserve"><value>Alt+X を登録できませんでした。</value></data>
+  <data name="WinXReorder" xml:space="preserve"><value>タブを移動</value></data>
+  <data name="WinXInstalled" xml:space="preserve"><value>インストールされているアプリ</value></data>
+  <data name="WinXBattery" xml:space="preserve"><value>電源とバッテリー</value></data>
+  <data name="WinXAboutPc" xml:space="preserve"><value>システム情報</value></data>
+  <data name="WinXNetwork" xml:space="preserve"><value>ネットワークとインターネット</value></data>
+  <data name="WinXDevices" xml:space="preserve"><value>デバイス マネージャー</value></data>
+  <data name="WinXDisks" xml:space="preserve"><value>ディスクの管理</value></data>
+  <data name="WinXComputer" xml:space="preserve"><value>コンピューターの管理</value></data>
+  <data name="WinXEvents" xml:space="preserve"><value>イベント ビューアー</value></data>
+  <data name="WinXTasks" xml:space="preserve"><value>タスク スケジューラ</value></data>
+  <data name="WinXServices" xml:space="preserve"><value>サービス</value></data>
+  <data name="WinXTerminal" xml:space="preserve"><value>Windows ターミナル</value></data>
+  <data name="WinXTerminalAdmin" xml:space="preserve"><value>Windows ターミナル (管理者)</value></data>
+  <data name="WinXTaskManager" xml:space="preserve"><value>タスク マネージャー</value></data>
+  <data name="WinXSettings" xml:space="preserve"><value>設定</value></data>
+  <data name="WinXExplorer" xml:space="preserve"><value>ファイル エクスプローラー</value></data>
+  <data name="WinXSearch" xml:space="preserve"><value>Windows 検索</value></data>
+  <data name="WinXRun" xml:space="preserve"><value>ファイル名を指定して実行</value></data>
+  <data name="WinXDesktop" xml:space="preserve"><value>デスクトップの表示</value></data>
+  <data name="WinXControl" xml:space="preserve"><value>コントロール パネル</value></data>
+  <data name="WinXResources" xml:space="preserve"><value>リソース モニター</value></data>
+  <data name="WinXPerformance" xml:space="preserve"><value>パフォーマンス モニター</value></data>
+  <data name="WinXEnvironment" xml:space="preserve"><value>環境変数</value></data>
+  <data name="WinXUpdate" xml:space="preserve"><value>Windows Update</value></data>
+  <data name="WinXUseAltX" xml:space="preserve"><value>Win+X タブのキー</value></data>
+  <data name="WinXTryAltX" xml:space="preserve"><value>Alt+X の登録を再試行</value></data>
+  <data name="WinXAltXOccupied" xml:space="preserve"><value>Alt+X は使用中です。</value></data>
+  <data name="WinXAltXRegistered" xml:space="preserve"><value>Alt+X は登録済みです。</value></data>
+  <data name="WinXAltXHidden" xml:space="preserve"><value>このタブを閉じるとキーを解放します。</value></data>
+  <data name="WinXAltXTrialOff" xml:space="preserve"><value>試用版では Alt+X は既定でオフです。</value></data>
+  <data name="WinXAltXOff" xml:space="preserve"><value>Alt+X はオフです。</value></data>
+  <data name="WinXAltXSaveFailed" xml:space="preserve"><value>Alt+X の設定を保存できませんでした。</value></data>
+  <data name="EdgeAccount" xml:space="preserve"><value>アカウント</value></data>
+  <data name="EdgeSettings" xml:space="preserve"><value>Windows の設定</value></data>
+  <data name="EdgePower" xml:space="preserve"><value>電源</value></data>
+  <data name="EdgeActions" xml:space="preserve"><value>Windows ショートカット</value></data>
+  <data name="EdgeYourInfo" xml:space="preserve"><value>Windows のユーザー情報</value></data>
+  <data name="EdgeSignIn" xml:space="preserve"><value>Windows のサインイン オプション</value></data>
+  <data name="EdgeWebsite" xml:space="preserve"><value>Microsoft アカウント サイト</value></data>
+  <data name="EdgeLock" xml:space="preserve"><value>ロック</value></data>
+  <data name="EdgeSignOut" xml:space="preserve"><value>サインアウト</value></data>
+  <data name="EdgeSleep" xml:space="preserve"><value>スリープ</value></data>
+  <data name="EdgeHibernate" xml:space="preserve"><value>休止状態</value></data>
+  <data name="EdgeShutDown" xml:space="preserve"><value>シャットダウン</value></data>
+  <data name="EdgeRestart" xml:space="preserve"><value>再起動</value></data>
+  <data name="EdgeUnavailable" xml:space="preserve"><value>利用できません</value></data>
+  <data name="EdgeOpenFailed" xml:space="preserve"><value>Windows はこのリンクを開けませんでした</value></data>
+  <data name="EdgeConfirm" xml:space="preserve"><value>続行する前に作業内容を保存してください。</value></data>
+  <data name="EdgeSimulateConfirm" xml:space="preserve"><value>この操作のシミュレーションを確認してください。</value></data>
+  <data name="EdgeSimulated" xml:space="preserve"><value>シミュレーションが完了しました。Windows に電源コマンドは送信されていません。</value></data>
+  <data name="EdgeCustomize" xml:space="preserve"><value>Tabbed Start のアカウント表示をカスタマイズ</value></data>
+  <data name="EdgeName" xml:space="preserve"><value>表示名</value></data>
+  <data name="EdgeResetName" xml:space="preserve"><value>システムの名前に戻す</value></data>
+  <data name="EdgeChoosePicture" xml:space="preserve"><value>画像を選択</value></data>
+  <data name="EdgeResetPicture" xml:space="preserve"><value>システムの画像に戻す</value></data>
+  <data name="EdgeApply" xml:space="preserve"><value>適用</value></data>
+  <data name="EdgeImageFiles" xml:space="preserve"><value>画像ファイル</value></data>
+  <data name="EdgeInvalidPicture" xml:space="preserve"><value>読み取り可能な 20 MB 以下の画像を選択してください。</value></data>
+  <data name="EdgeSaveFailed" xml:space="preserve"><value>Tabbed Start はアカウント表示を保存できませんでした。</value></data>
+  <data name="EdgeSearch" xml:space="preserve"><value>Windows 検索</value></data>
+  <data name="EdgeSearchFailed" xml:space="preserve"><value>Windows タスクバーの検索パネルを開けませんでした。</value></data>
+  <data name="EdgeShowEntry" xml:space="preserve"><value>この項目を表示</value></data>
+  <data name="EdgeHideOnSuccess" xml:space="preserve"><value>起動に成功したら Tabbed Start を非表示</value></data>
+  <data name="EdgeLaunchBehavior" xml:space="preserve"><value>起動後の動作</value></data>
+  <data name="EdgeLaunchOptions" xml:space="preserve"><value>Windows の項目とタブごとの動作</value></data>
+  <data name="EdgePage" xml:space="preserve"><value>タブ</value></data>
+  <data name="EdgeInheritPage" xml:space="preserve"><value>タブの設定を継承</value></data>
+  <data name="EdgeInheritGlobal" xml:space="preserve"><value>全体設定を継承</value></data>
+  <data name="EdgeAlwaysHide" xml:space="preserve"><value>Tabbed Start を非表示</value></data>
+  <data name="EdgeKeepVisible" xml:space="preserve"><value>Tabbed Start を表示したままにする</value></data>
+  <data name="SectionTabViews" xml:space="preserve"><value>タブ表示</value></data>
+  <data name="SectionPerTabOptions" xml:space="preserve"><value>タブごとに設定する</value></data>
+  <data name="TabViewMenu" xml:space="preserve"><value>表示</value></data>
+  <data name="TabViewGrid" xml:space="preserve"><value>アイコングリッド</value></data>
+  <data name="TabViewList" xml:space="preserve"><value>リスト</value></data>
+  <data name="TabViewOptions" xml:space="preserve"><value>リスト設定</value></data>
+  <data name="TabViewWidth" xml:space="preserve"><value>目標列幅（DIP）</value></data>
+  <data name="TabViewAlignment" xml:space="preserve"><value>列全体の配置</value></data>
+  <data name="TabViewLeft" xml:space="preserve"><value>左揃え</value></data>
+  <data name="TabViewCenter" xml:space="preserve"><value>中央揃え</value></data>
+  <data name="TabViewRight" xml:space="preserve"><value>右揃え</value></data>
+  <data name="TabViewFill" xml:space="preserve"><value>均等に広げる</value></data>
+  <data name="TabViewFont" xml:space="preserve"><value>名前のフォント</value></data>
+  <data name="TabViewFontSize" xml:space="preserve"><value>文字サイズ（DIP）</value></data>
+  <data name="TabViewIconSize" xml:space="preserve"><value>アイコンサイズ（DIP）</value></data>
+  <data name="TabViewDefaultFont" xml:space="preserve"><value>システム既定</value></data>
+  <data name="TabViewApply" xml:space="preserve"><value>適用</value></data>
+  <data name="TabViewCancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="PresetEditWidth" xml:space="preserve"><value>ウィンドウ幅の編集</value></data>
+  <data name="PresetWidthPx" xml:space="preserve"><value>ウィンドウ外幅（ピクセル）</value></data>
+  <data name="TabViewTarget" xml:space="preserve"><value>編集するタブ</value></data>
+  <data name="SectionGlobalView" xml:space="preserve"><value>共通表示</value></data>
+  <data name="SectionInheritView" xml:space="preserve"><value>共通の表示設定を使う</value></data>
+  <data name="WinXPresets" xml:space="preserve"><value>プリセットのツール</value></data>
+  <data name="PagesManage" xml:space="preserve"><value>タブの表示と復元</value></data>
+  <data name="PagesClose" xml:space="preserve"><value>閉じる</value></data>
+  <data name="PagesDirectory" xml:space="preserve"><value>目次</value></data>
+  <data name="PagesHide" xml:space="preserve"><value>目次を非表示</value></data>
+  <data name="PagesRestoreDirectory" xml:space="preserve"><value>目次を復元</value></data>
+  <data name="PagesNone" xml:space="preserve"><value>閉じたタブはありません。</value></data>
+  <data name="PagesClosed" xml:space="preserve"><value>非表示</value></data>
+  <data name="PagesVisible" xml:space="preserve"><value>表示中</value></data>
+  <data name="PagesOpen" xml:space="preserve"><value>開く</value></data>
+  <data name="PagesRestore" xml:space="preserve"><value>復元</value></data>
+  <data name="PagesEmpty" xml:space="preserve"><value>すべてのタブが非表示です</value></data>
+  <data name="PagesLast" xml:space="preserve"><value>通常のタブを 1 つ以上残してください。閉じたタブは後で復元できます。</value></data>
+  <data name="TabViewFree" xml:space="preserve"><value>自由配置</value></data>
+  <data name="TabViewRepack" xml:space="preserve"><value>このタブのアイコンを並べ直す</value></data>
+  <data name="TabViewFreeHint" xml:space="preserve"><value>空いている場所へドラッグすると位置を保存します。重なりを避けて配置します。余白の右クリックで並べ直せます。</value></data>
+  <data name="TabViewRepackPrompt" xml:space="preserve"><value>このタブの配置をリセットしますか？項目は保持されます。</value></data>
+  <data name="PagesNoHotkeys" xml:space="preserve"><value>試用版ではグローバルショートカットは無効です。</value></data>
+  <data name="PagesShowBadge" xml:space="preserve"><value>バッジを表示</value></data>
+  <data name="PagesSetHome" xml:space="preserve"><value>ホームに設定</value></data>
+  <data name="PagesBadge" xml:space="preserve"><value>タブのバッジ</value></data>
+  <data name="PagesChooseBadge" xml:space="preserve"><value>画像を選択…</value></data>
+  <data name="PagesClearBadge" xml:space="preserve"><value>バッジを削除</value></data>
+  <data name="PagesArtHome" xml:space="preserve"><value>家</value></data>
+  <data name="PagesArtFolder" xml:space="preserve"><value>フォルダー</value></data>
+  <data name="PagesArtStar" xml:space="preserve"><value>星</value></data>
+  <data name="PagesArtGames" xml:space="preserve"><value>ゲーム</value></data>
+  <data name="PagesArtEdit" xml:space="preserve"><value>編集</value></data>
+  <data name="PagesArtWork" xml:space="preserve"><value>仕事</value></data>
+  <data name="PagesHome" xml:space="preserve"><value>Tabbed Start を開くとき</value></data>
+  <data name="PagesAutomatic" xml:space="preserve"><value>最初の表示中の通常タブ</value></data>
+  <data name="PagesHomeHint" xml:space="preserve"><value>通常起動とトレイからの表示に適用します。指定タブを閉じると復元まで先頭の通常タブを使います。Win+X 用キーはツールタブを直接開きます。</value></data>
+  <data name="PagesNoHome" xml:space="preserve"><value>すべての通常タブが閉じています</value></data>
+  <data name="OpenLast" xml:space="preserve"><value>前回選択したタブ</value></data>
+  <data name="OpenSpecific" xml:space="preserve"><value>指定したタブ</value></data>
+  <data name="KeysTitle" xml:space="preserve"><value>ショートカット</value></data>
+  <data name="KeysHint" xml:space="preserve"><value>Ctrl+Alt+Z などを選択または入力し、「適用」を押します。空欄にすると無効になります。</value></data>
+  <data name="KeysLauncher" xml:space="preserve"><value>Tabbed Start を開く</value></data>
+  <data name="KeysWinX" xml:space="preserve"><value>Win+X タブを開く</value></data>
+  <data name="KeysSearch" xml:space="preserve"><value>Tabbed Start の項目を検索</value></data>
+  <data name="KeysApply" xml:space="preserve"><value>適用</value></data>
+  <data name="KeysReset" xml:space="preserve"><value>既定に戻す</value></data>
+  <data name="KeysReserved" xml:space="preserve"><value>Alt+Space はウィンドウメニューと競合します。Win を含む組み合わせは OS が予約している場合があります。</value></data>
+  <data name="KeysChoose" xml:space="preserve"><value>選択</value></data>
+  <data name="KeysIdle" xml:space="preserve"><value>未登録</value></data>
+  <data name="KeysOff" xml:space="preserve"><value>オフ</value></data>
+  <data name="KeysOn" xml:space="preserve"><value>登録済み</value></data>
+  <data name="KeysHidden" xml:space="preserve"><value>Tabbed Start の設定で Win+X タブを表示してください。</value></data>
+  <data name="KeysPending" xml:space="preserve"><value>上記のキーを登録できません。設定で変更、再試行、または初期値に戻してください。</value></data>
+  <data name="KeysState" xml:space="preserve"><value>現在</value></data>
+  <data name="KeysConflict" xml:space="preserve"><value>重複または使用中です。変更は未適用です。別のキーを選ぶか、再試行またはリセットしてください。</value></data>
+  <data name="KeysInvalid" xml:space="preserve"><value>無効な組み合わせです。別のキーを選ぶかリセットしてください。</value></data>
+  <data name="KeysFailed" xml:space="preserve"><value>失敗しました。アプリのファイルとキー設定を確認して再試行してください。</value></data>
+  <data name="KeysSearchHint" xml:space="preserve"><value>検索ページを開き、検索欄にフォーカスします。すぐに入力でき、Esc で元のタブに戻れます。</value></data>
+  <data name="SectionTabBar" xml:space="preserve"><value>タブとホーム</value></data>
+  <data name="TabViewLines" xml:space="preserve"><value>名前の行数</value></data>
+  <data name="TabViewOneLine" xml:space="preserve"><value>1 行</value></data>
+  <data name="TabViewTwoLines" xml:space="preserve"><value>最大 2 行で折り返す</value></data>
+  <data name="TabViewGapX" xml:space="preserve"><value>横の間隔（DIP）</value></data>
+  <data name="TabViewGapY" xml:space="preserve"><value>縦の間隔（DIP）</value></data>
+  <data name="TabViewAllHint" xml:space="preserve"><value>個別設定のないタブに適用されます。</value></data>
+  <data name="TabViewPageHint" xml:space="preserve"><value>選択したタブだけに適用されます。</value></data>
+  <data name="TabViewCaptionHint" xml:space="preserve"><value>長い名前は自動で折り返せます。表示テキストの編集時に Enter で改行できます。</value></data>
+  <data name="TabViewListSize" xml:space="preserve"><value>リストの文字サイズ（DIP）</value></data>
+  <data name="CaptionBreakHint" xml:space="preserve"><value>Enter で改行。アイコンの下に最大 2 行表示します。</value></data>
+  <data name="BatchBreakHint" xml:space="preserve"><value>Shift+Enter で改行、Enter で次の項目へ</value></data>
+  <data name="PagesIcons" xml:space="preserve"><value>アイコン</value></data>
+  <data name="PagesEmoji" xml:space="preserve"><value>絵文字</value></data>
+  <data name="PagesClear" xml:space="preserve"><value>クリア</value></data>
+  <data name="PagesSearchArt" xml:space="preserve"><value>アイコンや絵文字を検索</value></data>
+  <data name="PagesNoArt" xml:space="preserve"><value>この種類に一致する項目がありません。別の語を試してください。</value></data>
+  <data name="PagesTint0" xml:space="preserve"><value>タブの文字色に合わせる</value></data>
+  <data name="PagesTint1" xml:space="preserve"><value>白黒</value></data>
+  <data name="PagesTint2" xml:space="preserve"><value>赤</value></data>
+  <data name="PagesTint3" xml:space="preserve"><value>オレンジ</value></data>
+  <data name="PagesTint4" xml:space="preserve"><value>金</value></data>
+  <data name="PagesTint5" xml:space="preserve"><value>緑</value></data>
+  <data name="PagesTint6" xml:space="preserve"><value>青</value></data>
+  <data name="PagesTint7" xml:space="preserve"><value>紫</value></data>
+  <data name="PagesTint8" xml:space="preserve"><value>ピンク</value></data>
+  <data name="ManagerLost" xml:space="preserve"><value>設定または一括編集の接続が切れました。ウィンドウを開き直し、直前の変更を確認してください。</value></data>
+  <data name="DevPower" xml:space="preserve"><value>電源操作を実行する</value></data>
+  <data name="DevPowerHint" xml:space="preserve"><value>このベータ版のみに適用されます。開発者モードをオフにするとシミュレーションに戻ります。ショートカットは変わりません。</value></data>
+  <data name="DevPowerEnable" xml:space="preserve"><value>有効にする</value></data>
+  <data name="DevPowerWarning" xml:space="preserve"><value>ロック、スリープ、休止状態はすぐに実行されます。サインアウト、シャットダウン、再起動には確認が必要です。</value></data>
+  <data name="EdgeLiveMode" xml:space="preserve"><value>実際に実行</value></data>
+  <data name="EdgeTestMode" xml:space="preserve"><value>シミュレーションのみ</value></data>
+  <data name="SettingsReload" xml:space="preserve"><value>再読み込み</value></data>
+  <data name="SettingsPending" xml:space="preserve"><value>未適用の変更があります</value></data>
+  <data name="SettingsIndependent" xml:space="preserve"><value>エディターで個別に保存します。</value></data>
+  <data name="SettingsCloseQuestion" xml:space="preserve"><value>変更を破棄して設定を閉じますか？</value></data>
+  <data name="SettingsQuitQuestion" xml:space="preserve"><value>設定の変更を破棄して Tabbed Start を終了しますか？</value></data>
+  <data name="SettingsReloadQuestion" xml:space="preserve"><value>変更を破棄して再読み込みしますか？</value></data>
+  <data name="SettingsDiscardNote" xml:space="preserve"><value>すべてのページの未適用の変更が失われます。実行済みの操作と個別に保存した内容は残ります。</value></data>
+  <data name="SettingsDiscard" xml:space="preserve"><value>変更を破棄</value></data>
+  <data name="SettingsContinue" xml:space="preserve"><value>編集を続ける</value></data>
+  <data name="SettingsConflict" xml:space="preserve"><value>設定またはタブが変更されました。編集内容を確認するか、再読み込みしてください。</value></data>
+  <data name="SettingsDiskConflict" xml:space="preserve"><value>他のプログラムが {0} を変更しました。ファイルを確認し、Tabbed Start を再起動してください。</value></data>
+  <data name="SettingsRollbackError" xml:space="preserve"><value>一部の設定ファイルを復元できませんでした。現在の Tabbed Start プロファイルフォルダーをバックアップしてから、Tabbed Start を再起動して復元を完了してください。</value></data>
+  <data name="SettingsInvalid" xml:space="preserve"><value>数値の範囲と必須項目を確認してください。</value></data>
+  <data name="SettingsDisconnected" xml:space="preserve"><value>接続が切れ、保存結果を確認できません。変更を控えて Tabbed Start を開き直してください。</value></data>
+  <data name="SettingsRestoreBlocked" xml:space="preserve"><value>復元の前に変更を適用するか、再読み込みで破棄してください。</value></data>
+  <data name="SettingsRecoveryNotice" xml:space="preserve"><value>一覧の表示切り替えとタブの復元はすぐに反映されます。</value></data>
+  <data name="SettingsWinXNotice" xml:space="preserve"><value>タブの表示切り替え、ツールの追加、削除、復元はすぐに反映されます。</value></data>
+  <data name="SettingsCacheNotice" xml:space="preserve"><value>キャッシュの消去と移動はすぐに実行されます。</value></data>
+  <data name="SettingsBackupNotice" xml:space="preserve"><value>バックアップとエクスポートはすぐに実行され、未適用の変更は含まれません。バックアップの間隔を保存するには「適用」を選択してください。</value></data>
+  <data name="SettingsDevNotice" xml:space="preserve"><value>開発者向けオプションの変更はすぐに反映されます。</value></data>
+  <data name="SettingsApplied" xml:space="preserve"><value>適用しました</value></data>
+  <data name="SettingsReloaded" xml:space="preserve"><value>Tabbed Start のメインプロセスから保存済みの設定を再読み込みしました</value></data>
+  <data name="SettingsQuitExternal" xml:space="preserve"><value>今終了すると、ディスク上のファイルはそのまま残り、タブと項目の未保存の変更は破棄されます。</value></data>
+  <data name="SettingsTrialBackup" xml:space="preserve"><value>試用版の設定とバックアップは app\TrialProfile に保存されます。移行前にバックアップをエクスポートしてください。</value></data>
+  <data name="SettingsReloadSource" xml:space="preserve"><value>Tabbed Start のメインプロセスから保存済みの設定を読み込みます。</value></data>
+  <data name="SearchHint" xml:space="preserve"><value>全タブ、グループ、項目を大文字と小文字を区別せずに検索。正規表現の例 /vi.*di/</value></data>
+  <data name="InvalidRegex" xml:space="preserve"><value>無効な正規表現です</value></data>
+  <data name="RegexTimeout" xml:space="preserve"><value>検索がタイムアウトしました。式を短くしてください。</value></data>
+  <data name="ResultsTitle" xml:space="preserve"><value>検索結果</value></data>
+  <data name="ResultName" xml:space="preserve"><value>名前</value></data>
+  <data name="ResultSource" xml:space="preserve"><value>タブ / グループ</value></data>
+  <data name="ResultCount" xml:space="preserve"><value>{0} 件</value></data>
+  <data name="ResultEmpty" xml:space="preserve"><value>一致する項目がありません</value></data>
+  <data name="SearchBack" xml:space="preserve"><value>戻る (Esc)</value></data>
+  <data name="ScaleInput" xml:space="preserve"><value>倍率 (0.25–6)、Enter で適用</value></data>
+  <data name="StartSettingsTitle" xml:space="preserve"><value>設定-スタート</value></data>
+  <data name="SideTaskbarOpen" xml:space="preserve"><value>Side Taskbar を開く</value></data>
+  <data name="SideTaskbarHint" xml:space="preserve"><value>初回は Side.Taskbar.exe を選択します。パスを変更するには、Shift キーを押しながら開いてください。</value></data>
+  <data name="QuickExitReminder" xml:space="preserve"><value>終了前に確認</value></data>
+  <data name="QuickExitHint" xml:space="preserve"><value>電源メニューから Tabbed Start を終了するときに、失われる変更を知らせます。</value></data>
+  <data name="QuickExitLoss" xml:space="preserve"><value>未適用の設定と、一括編集を含む未保存の項目の変更は失われます。保存済みの内容は残ります。</value></data>
+  <data name="QuickExitSkip" xml:space="preserve"><value>今後は表示しない</value></data>
+  <data name="ExitTabbedStart" xml:space="preserve"><value>Tabbed Start を終了</value></data>
+  <data name="ChooseTaskbar" xml:space="preserve"><value>展開したフォルダーの Side.Taskbar.exe を選んでください。</value></data>
+  <data name="ItemCountsSummary" xml:space="preserve"><value>すべてのタブ（非表示ページと Win+X ページを含む） · {0} · {1}</value></data>
+  <data name="ItemCountGroupOne" xml:space="preserve"><value>{0} グループ</value></data>
+  <data name="ItemCountGroups" xml:space="preserve"><value>{0} グループ</value></data>
+  <data name="ItemCountLinkOne" xml:space="preserve"><value>{0} リンク</value></data>
+  <data name="ItemCountLinks" xml:space="preserve"><value>{0} リンク</value></data>
+  <data name="ItemCountsTooltip" xml:space="preserve"><value>非表示ページと既存の Win+X ページを含むすべてのタブが対象です。グループは1つにつきグループ数1として数え、グループ自体はリンクに含めません。独立した起動項目とグループ内の起動項目は実際の入口ごとにリンク1として数え、同じ対象を指す2つのショートカットも2本として数えます。ディレクトリ、検索結果、ページ切り替え、削除済み項目は重複して数えません。</value></data>
+  <data name="SearchLocatePageHint" xml:space="preserve"><value>そのタブでこの項目を探す（起動しません）</value></data>
+</root>
